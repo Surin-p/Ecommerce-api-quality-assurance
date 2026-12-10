@@ -109,6 +109,36 @@ Future improvements:
 - Integrate automated tests with GitHub Actions
 - Add test execution evidence
 
+## Automated API Testing with Newman
+
+This project uses Newman to execute the Postman API test collection through the command line.
+
+### Prerequisites
+- Node.js
+- Newman
+
+### Run automated tests
+
+1. Download the Postman collection.
+2. Install Newman:
+
+   npm install -g newman
+
+3. Run the test collection:
+
+   newman run "E-commerce API - Quality Assurance.postman_collection.json" --env-var "baseUrl=https://dummyjson.com"
+
+Alternatively, Windows users can execute `run-tests.bat`.
+
+### Latest Test Execution Results
+
+- Requests executed: 13
+- Assertions passed: 69
+- Failed assertions: 0
+- Failed test scripts: 0
+- Average response time: 277 ms
+
+
 ---
 
 **Author:** Prakriti Poudel  
